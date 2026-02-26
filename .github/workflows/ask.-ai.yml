@@ -15,7 +15,8 @@ jobs:
               with:
                 token: ${{ secrets.GITHUB_TOKEN }}
                 prompt: |
-                    Give me a programming joke.
+                    tell me how to deploy a .net web app to GCP as a web server like in app service on Azure.
+                    Also, bring up the workflow example
 
             - name: Display AI Response
               run: |
